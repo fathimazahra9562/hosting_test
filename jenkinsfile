@@ -3,7 +3,7 @@ pipeline {
   stages {
     stage('Checkout') {
       steps {
-        sh'echo"checkout pass"'
+        sh 'echo "checkout pass" '
        //git branch: 'main', url: 'https://github.com/Doom710/hosting_test'
       }
     }
